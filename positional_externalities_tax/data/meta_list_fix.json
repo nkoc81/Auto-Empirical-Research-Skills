@@ -1,0 +1,77 @@
+{
+ "keen2017": {
+  "key": "keen2017",
+  "doi": "10.1016/j.jpubeco.2017.04.006",
+  "crossref_found": true,
+  "title": "Optimal tax administration",
+  "authors": [
+   "Keen, Michael",
+   "Slemrod, Joel"
+  ],
+  "year": 2017,
+  "issued": [
+   2017,
+   8
+  ],
+  "journal": "Journal of Public Economics",
+  "volume": "152",
+  "issue": null,
+  "page": "133-142",
+  "article_number": null,
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "cited_by_openalex": 338,
+  "abstract": "This paper sets out a framework for analyzing optimal interventions by a tax administration, one that parallels and can be closely integrated with established frameworks for thinking about optimal tax policy. Its key contribution is the development of a summary measure of the impact of administrative interventions—the “enforcement elasticity of tax revenue”—that is a sufficient statistic for the behavioral response to such interventions, much as the elasticity of taxable income serves as a sufficient statistic for the response to tax rates. Among the applications are characterizations of the optimal balance between policy and administrative measures, and of the optimal compliance gap.",
+  "abstract_source": "semanticscholar"
+ },
+ "gillitzer2017": {
+  "key": "gillitzer2017",
+  "doi": "10.1111/sjoe.12174",
+  "crossref_found": true,
+  "title": "A Characteristics Approach to Optimal Taxation: Line Drawing and Tax‐Driven Product Innovation",
+  "authors": [
+   "Gillitzer, Christian",
+   "Kleven, Henrik Jacobsen",
+   "Slemrod, Joel"
+  ],
+  "year": 2017,
+  "issued": [
+   2017,
+   3
+  ],
+  "journal": "The Scandinavian Journal of Economics",
+  "volume": "119",
+  "issue": "2",
+  "page": "240-267",
+  "article_number": null,
+  "type": "journal-article",
+  "publisher": "Wiley",
+  "cited_by_openalex": 26,
+  "abstract": "Real‐world tax legislation assigns goods to different categories of tax rates on the basis of observable characteristics, allowing the tax system to handle a constantly evolving set of available goods. We recast the theory of optimal taxation in the language of characteristics, and we show how to optimally draw lines that delineate tax‐rate regimes. Such lines are associated with notches in tax liability as a function of characteristics, creating incentives to introduce goods with new combinations of characteristics in order to reduce tax liability. With a restricted set of tax instruments, such notches are in general part of the second‐best optimal tax system.",
+  "abstract_source": "openalex"
+ },
+ "gauthier2023": {
+  "key": "gauthier2023",
+  "doi": "10.2307/48744149",
+  "crossref_found": true,
+  "title": "TARGETING TAXES ON LOCAL EXTERNALITIES",
+  "authors": [
+   "Gauthier, ",
+   "Henriet, "
+  ],
+  "year": 2023,
+  "issued": [
+   2023
+  ],
+  "journal": "Annals of Economics and Statistics",
+  "volume": null,
+  "issue": "151",
+  "page": "1",
+  "article_number": null,
+  "type": "journal-article",
+  "publisher": "JSTOR",
+  "cited_by_openalex": 4,
+  "abstract": "We consider optimal anonymous consumption taxes in situations where the magnitude of an externality varies with individuals who cause it. For instance, urban fuel consumers generate greater pollution damages compared to rural consumers, but both groups are subjected to the same fuel tax. We provide a condition for the validity of the targeting principle, where external concerns are only addressed through the tax imposed on the commodity responsible for the externality. When this condition holds, one can separate the equity/efficiency and environmental components of this tax. An illustration suggests that Pigovian considerations explain most of the fuel tax in France.",
+  "abstract_source": "openalex"
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "Journal of Economic Issues": {
+  "name": "Journal of Economic Issues",
+  "issn": "0021-3624",
+  "publisher": "Taylor & Francis",
+  "is_oa": false,
+  "doaj": false,
+  "apc_usd": null,
+  "h": 106,
+  "two_yr": 1.35,
+  "works": 5963
+ },
+ "Review of Social Economy": {
+  "name": "Review of Social Economy",
+  "issn": "0034-6764",
+  "publisher": "Routledge",
+  "is_oa": false,
+  "doaj": false,
+  "apc_usd": null,
+  "h": 72,
+  "two_yr": 1.2,
+  "works": 2887
+ },
+ "International Journal of Social Economics": {
+  "name": "International Journal of Social Economics",
+  "issn": "0306-8293",
+  "publisher": "Emerald Publishing Limited",
+  "is_oa": false,
+  "doaj": false,
+  "apc_usd": null,
+  "h": 105,
+  "two_yr": 5.1,
+  "works": 3386
+ },
+ "Journal of Behavioral and Experimental Economics": {
+  "name": "Journal of Behavioral and Experimental Economics",
+  "issn": "2214-8043",
+  "publisher": "Elsevier BV",
+  "is_oa": false,
+  "doaj": false,
+  "apc_usd": 2830,
+  "h": 68,
+  "two_yr": 2.65,
+  "works": 1468
+ },
+ "Journal of Economic Psychology": {
+  "name": "Journal of Economic Psychology",
+  "issn": "0167-4870",
+  "publisher": "Elsevier BV",
+  "is_oa": false,
+  "doaj": false,
+  "apc_usd": 3710,
+  "h": 213,
+  "two_yr": 3.36,
+  "works": 2800
+ },
+ "Economics and Philosophy": {
+  "name": "Economics and Philosophy",
+  "issn": "0266-2671",
+  "publisher": "Cambridge University Press",
+  "is_oa": false,
+  "doaj": false,
+  "apc_usd": 3550,
+  "h": 91,
+  "two_yr": 2.01,
+  "works": 1466
+ },
+ "Public Finance Review": {
+  "name": "Public Finance Review",
+  "issn": "1091-1421",
+  "publisher": "SAGE Publishing",
+  "is_oa": false,
+  "doaj": false,
+  "apc_usd": 3650,
+  "h": 71,
+  "two_yr": 1.69,
+  "works": 982
+ },
+ "Journal of Economic Behavior & Organization": {
+  "name": "Journal of Economic Behavior & Organization",
+  "issn": "0167-2681",
+  "publisher": "Elsevier BV",
+  "is_oa": false,
+  "doaj": false,
+  "apc_usd": 3180,
+  "h": 256,
+  "two_yr": 4.79,
+  "works": 7924
+ },
+ "Socio-Economic Review": {
+  "name": "Socio-Economic Review",
+  "issn": "1475-1461",
+  "publisher": "Oxford University Press",
+  "is_oa": false,
+  "doaj": false,
+  "apc_usd": 3718,
+  "h": 128,
+  "two_yr": 4.95,
+  "works": 1170
+ },
+ "Journal of Institutional Economics": {
+  "name": "Journal of Institutional Economics",
+  "issn": "1744-1374",
+  "publisher": "Cambridge University Press",
+  "is_oa": false,
+  "doaj": false,
+  "apc_usd": 3550,
+  "h": 79,
+  "two_yr": 4.03,
+  "works": 1027
+ },
+ "Review of Behavioral Economics": {
+  "name": "Review of Behavioral Economics",
+  "issn": "2326-6198",
+  "publisher": "Now Publishers",
+  "is_oa": false,
+  "doaj": false,
+  "apc_usd": null,
+  "h": 25,
+  "two_yr": 1.06,
+  "works": 286
+ },
+ "Behavioural Public Policy": {
+  "name": "Behavioural Public Policy",
+  "issn": "2398-063X",
+  "publisher": "Cambridge University Press",
+  "is_oa": false,
+  "doaj": false,
+  "apc_usd": 3550,
+  "h": 48,
+  "two_yr": 3.24,
+  "works": 432
+ },
+ "FinanzArchiv": {
+  "name": "FinanzArchiv Public Finance Analysis",
+  "issn": "0015-2218",
+  "publisher": "Mohr Siebeck Verlag",
+  "is_oa": false,
+  "doaj": false,
+  "apc_usd": null,
+  "h": 51,
+  "two_yr": 1.0,
+  "works": 898
+ },
+ "International Tax and Public Finance": {
+  "name": "International Tax and Public Finance",
+  "issn": "0927-5940",
+  "publisher": "Springer Science+Business Media",
+  "is_oa": false,
+  "doaj": false,
+  "apc_usd": 3090,
+  "h": 108,
+  "two_yr": 4.37,
+  "works": 1454
+ },
+ "Journal of Consumer Policy": {
+  "name": "Journal of Consumer Policy",
+  "issn": "0168-7034",
+  "publisher": "Springer Science+Business Media",
+  "is_oa": false,
+  "doaj": false,
+  "apc_usd": 3390,
+  "h": 102,
+  "two_yr": 4.32,
+  "works": 1553
+ },
+ "Cambridge Journal of Economics": {
+  "name": "Cambridge Journal of Economics",
+  "issn": "0309-166X",
+  "publisher": "Oxford University Press",
+  "is_oa": false,
+  "doaj": false,
+  "apc_usd": 4514,
+  "h": 180,
+  "two_yr": 3.44,
+  "works": 2592
+ },
+ "Ecological Economics": {
+  "name": "Ecological Economics",
+  "issn": "0921-8009",
+  "publisher": "Elsevier BV",
+  "is_oa": false,
+  "doaj": false,
+  "apc_usd": 3730,
+  "h": 388,
+  "two_yr": 8.79,
+  "works": 8894
+ },
+ "Kyklos": {
+  "name": "Kyklos",
+  "issn": "0023-5962",
+  "publisher": "Wiley",
+  "is_oa": false,
+  "doaj": false,
+  "apc_usd": 3800,
+  "h": 130,
+  "two_yr": 2.44,
+  "works": 3540
+ }
+}

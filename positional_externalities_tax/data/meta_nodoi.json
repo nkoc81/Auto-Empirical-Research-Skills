@@ -1,0 +1,69 @@
+{
+ "bagwell1996": {
+  "title": "Veblen Effects in a Theory of Conspicuous Consumption",
+  "authors": [
+   "Laurie Simon Bagwell",
+   "B. Douglas Bernheim"
+  ],
+  "year": 1996,
+  "journal": "American Economic Review",
+  "volume": "86",
+  "issue": "3",
+  "first_page": "349",
+  "last_page": "373",
+  "openalex": "https://openalex.org/W1514683506"
+ },
+ "frank1985": {
+  "title": "The Demand for Unobservable and Other Nonpositional Goods",
+  "authors": [
+   "Robert H. Frank"
+  ],
+  "year": 1985,
+  "journal": "American Economic Review",
+  "volume": "75",
+  "issue": "1",
+  "first_page": "101",
+  "last_page": "116",
+  "openalex": "https://openalex.org/W1588323928"
+ },
+ "baumol1972": {
+  "title": "On Taxation and the Control of Externalities",
+  "authors": [
+   "William J. Baumöl"
+  ],
+  "year": 1972,
+  "journal": "American Economic Review",
+  "volume": "62",
+  "issue": "3",
+  "first_page": "307",
+  "last_page": "322",
+  "openalex": "https://openalex.org/W1501879439"
+ },
+ "mishan1971": {
+  "title": "The Postwar Literature on Externalities: An Interpretative Essay",
+  "authors": [
+   "Ezra J. Mishan"
+  ],
+  "year": 1971,
+  "journal": "Journal of Economic Literature",
+  "volume": "9",
+  "issue": "1",
+  "first_page": "1",
+  "last_page": "28",
+  "openalex": "https://openalex.org/W1519396984"
+ },
+ "kashdan2006": {
+  "title": "Assume the Positional: Comment on Robert Frank",
+  "authors": [
+   "Andrew Kashdan",
+   "Daniel Benjamin Klein"
+  ],
+  "year": 2006,
+  "journal": "RePEc: Research Papers in Economics",
+  "volume": "3",
+  "issue": "3",
+  "first_page": "412",
+  "last_page": "434",
+  "openalex": "https://openalex.org/W2152540264"
+ }
+}
