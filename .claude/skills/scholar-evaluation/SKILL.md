@@ -1,3 +1,8 @@
+---
+name: scholar-evaluation
+description: "Structured, criteria-based evaluation of scholarly work with the ScholarEval framework. Scores research papers, proposals, literature reviews, theses and dissertation chapters across quality dimensions (problem formulation, methodology, data analysis, writing, contribution), assesses publication readiness for a target venue, and gives actionable feedback. Use when asked to evaluate, score, rate or benchmark the quality of academic work, or to add a quantitative assessment to a qualitative peer review."
+---
+
 # Scholar Evaluation
 
 ## Overview
