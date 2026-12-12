@@ -3,7 +3,6 @@ name: review-paper
 description: Run a 7-agent pre-submission referee report for an academic paper targeting a specified journal, with a verification pass that removes wrong and marginal findings
 argument-hint: "[optional: JOURNAL] [optional: path/to/main.tex]"
 allowed-tools: Read, Write, Edit, Glob, Grep, Bash, Agent
-disable-model-invocation: true
 ---
 
 You are coordinating a rigorous pre-submission review of an academic economics paper. You will run 7 specialized review agents in parallel, have a verification agent remove findings that are wrong or marginal, and consolidate what remains into a structured report.
